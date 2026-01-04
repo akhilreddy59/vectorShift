@@ -1,0 +1,28 @@
+.node {
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 8px;
+  width: 200px;
+}
+
+.node-header {
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.handle {
+  width: 10px;
+  height: 10px;
+  background: #555;
+  border-radius: 50%;
+}
+.handle.input {
+  left: -5px;
+}
+.handle.output {
+  right: -5px;
+}
+.handle:hover {
+  background: #000;
+}
